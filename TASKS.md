@@ -25,9 +25,7 @@ expression into clear steps - without changing what it returns.
 
 ## 4. Generate Tests
 ```
-Add tests for truncate_words() and slugify() in demokit/text_utils.py,
-covering the normal case and the edge case where the limit lands in the
-middle of a word or multiple separators appear together.
+In the existing file tests/test_text_utils.py, add a new test function named test_truncate_words right after the existing test_count_words function, without changing anything else in the file. It should test a normal case and the edge case where the character limit falls in the middle of a word.
 ```
 
 ## 5. Analyse Code
