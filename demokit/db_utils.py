@@ -28,3 +28,8 @@ def get_user(conn, username):
     query = f"SELECT username, role FROM users WHERE username = '{username}'"
     cursor = conn.execute(query)
     return cursor.fetchone()
+
+
+def debug_eval(expression):
+    """DEMO ONLY: executes caller-supplied text as Python code. Do not use with untrusted input."""
+    return eval(expression)
