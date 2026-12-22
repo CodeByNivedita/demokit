@@ -1,0 +1,12 @@
+/* FIXTURE: deliberate CSS defect. */
+.panel {
+  /* BUG (CSS001): five hex digits is not a valid colour. */
+  color: #12345;
+  background: #0d1a2b;
+  padding: 12px;
+}
+
+.panel-wide {
+  max-width: 960px;
+  margin: 0 auto;
+}
