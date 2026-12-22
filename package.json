@@ -1,0 +1,11 @@
+{
+  "name": "demokit-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fixture front-end for CodeGuard AI demonstrations.",
+  "dependencies": {
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- FIXTURE: deliberate HTML defects. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>demokit</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- BUG (HTML001): duplicate class attribute. -->
+    <div class="panel" class="panel-wide" id="main">
+      <h1>demokit</h1>
+      <!-- BUG (HTML003): image without alt text. -->
+      <img src="logo.png" width="64" />
+    </div>
+    <!-- BUG (HTML002): the id "main" is repeated. -->
+    <div id="main">
+      <p>A fixture page.</p>
+    </div>
+  </body>
+</html>

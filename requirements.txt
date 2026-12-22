@@ -1,0 +1,2 @@
+# Fixture dependency manifest. Nothing here is installed by CodeGuard AI.
+pytest>=8,<9
