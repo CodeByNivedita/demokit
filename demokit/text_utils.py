@@ -17,7 +17,11 @@ def truncate_words(text, limit):
     """
     if len(text) <= limit:
         return text
-    return text[:limit]
+
+    cutoff = text.rfind(" ", 0, limit + 1)
+    if cutoff == -1:
+        return ""
+    return text[:cutoff]
 
 
 # A run of punctuation/whitespace should collapse to one separator; the
